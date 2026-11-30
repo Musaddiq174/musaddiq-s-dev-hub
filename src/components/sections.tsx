@@ -55,7 +55,7 @@ export function Hero() {
           </h1>
           <p className="mt-3 text-xl font-semibold text-primary sm:text-2xl">{profile.title}</p>
           <p className="mt-2 font-mono text-xs text-muted-foreground sm:text-sm">
-            Django &amp; REST APIs · Backend Development
+            {profile.subtitle}
           </p>
           <p className="mt-6 max-w-xl text-base leading-relaxed text-muted-foreground">
             {profile.intro}
@@ -340,7 +340,7 @@ export function Footer() {
         <div>
           <p className="text-base font-semibold">{profile.name}</p>
           <p className="mt-1 text-sm text-muted-foreground">
-            Junior Python Developer | Django &amp; REST APIs
+            {profile.title}
           </p>
         </div>
         <nav aria-label="Footer navigation">

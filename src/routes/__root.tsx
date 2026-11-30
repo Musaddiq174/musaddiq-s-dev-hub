@@ -78,11 +78,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Musaddiq Hussain | Junior Python Developer" },
+      { title: "Musaddiq Hussain | Python & Generative AI Developer" },
       {
         name: "description",
         content:
-          "Portfolio of Musaddiq Hussain, a Junior Python Developer working with Python, Django and RESTful APIs.",
+          "Portfolio of Musaddiq Hussain, a Python & Generative AI Developer working with Django, FastAPI, REST APIs, LLMs and RAG.",
       },
       { name: "author", content: "Musaddiq Hussain" },
       { property: "og:type", content: "website" },

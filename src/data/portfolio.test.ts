@@ -1,6 +1,15 @@
 import { strict as assert } from "node:assert";
 import { test } from "node:test";
-import { experience, skillGroups } from "./portfolio.ts";
+import { experience, profile, skillGroups } from "./portfolio.ts";
+
+test("profile introduction matches the supplied developer positioning", () => {
+  assert.equal(profile.title, "Python & Generative AI Developer");
+  assert.equal(profile.subtitle, "Django & FastAPI · REST APIs · LLMs & RAG");
+  assert.equal(
+    profile.intro,
+    "I build backend APIs and AI-powered web applications using Python, Django, and FastAPI. I work with LLM APIs, RAG, and LangChain, and pair them with React and Next.js to take features from database to interface, with a focus on clean code, secure authentication, and practical problem-solving.",
+  );
+});
 
 const seoSkills = [
   "SEO Content Writing",

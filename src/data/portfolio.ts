@@ -1,7 +1,8 @@
 export const profile = {
   name: "Musaddiq Hussain",
-  title: "Junior Python Developer",
-  fullTitle: "Junior Python Developer | Django & REST APIs | Backend Development",
+  title: "Python & Generative AI Developer",
+  subtitle: "Django & FastAPI · REST APIs · LLMs & RAG",
+  fullTitle: "Python & Generative AI Developer | Django & FastAPI · REST APIs · LLMs & RAG",
   location: "Lahore, Punjab, Pakistan",
   email: "musaddiqh02@gmail.com",
   phone: "+92 306 9744983",
@@ -9,7 +10,7 @@ export const profile = {
   github: "https://github.com/Musaddiq174",
   linkedin: "https://linkedin.com/in/musaddiq-hussain/",
   intro:
-    "I build reliable backend applications, RESTful APIs, and database-driven solutions using Python and Django, with a focus on clean code, secure authentication, and practical problem solving.",
+    "I build backend APIs and AI-powered web applications using Python, Django, and FastAPI. I work with LLM APIs, RAG, and LangChain, and pair them with React and Next.js to take features from database to interface, with a focus on clean code, secure authentication, and practical problem-solving.",
   about:
     "Results-driven Junior Python Developer skilled in Django, RESTful API development, and database management. Strong foundation in backend engineering, secure authentication, and performance optimization. Experienced in collaborative team projects focused on scalable web applications, efficient data handling, and clean, maintainable code. Passionate about learning new technologies and applying them to solve real-world problems.",
   education: {

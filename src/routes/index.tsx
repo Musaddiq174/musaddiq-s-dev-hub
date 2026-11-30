@@ -3,9 +3,9 @@ import { Navbar } from "@/components/navbar";
 import { About, Certifications, Contact, Experience, Footer, Hero, Skills } from "@/components/sections";
 import { ProjectsSection } from "@/components/projects";
 
-const title = "Musaddiq Hussain | Junior Python Developer | Django & REST APIs";
+const title = "Musaddiq Hussain | Python & Generative AI Developer";
 const description =
-  "Portfolio of Musaddiq Hussain, a Junior Python Developer specializing in Python, Django, RESTful APIs, backend development, databases, and modern web applications.";
+  "I build backend APIs and AI-powered web applications using Python, Django, and FastAPI. I work with LLM APIs, RAG, and LangChain, and pair them with React and Next.js to take features from database to interface, with a focus on clean code, secure authentication, and practical problem-solving.";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -29,7 +29,7 @@ export const Route = createFileRoute("/")({
           "@context": "https://schema.org",
           "@type": "Person",
           name: "Musaddiq Hussain",
-          jobTitle: "Junior Python Developer",
+          jobTitle: "Python & Generative AI Developer",
           email: "mailto:musaddiqh02@gmail.com",
           telephone: "+923069744983",
           address: {

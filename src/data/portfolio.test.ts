@@ -11,15 +11,67 @@ test("profile introduction matches the supplied developer positioning", () => {
   );
 });
 
-const seoSkills = [
-  "SEO Content Writing",
-  "Keyword Research",
-  "On-Page SEO",
-  "Product Description Writing",
-  "Content Optimization",
-  "Meta Title & Description Optimization",
-  "Shopify",
-  "Website Content Management",
+const expectedSkillGroups = [
+  {
+    title: "Generative AI",
+    items: [
+      "LLM APIs (OpenAI, Claude, Gemini)",
+      "LangChain",
+      "RAG",
+      "Embeddings",
+      "Prompt Engineering",
+      "Tool / Function Calling",
+      "LangGraph",
+      "AI Agents",
+    ],
+    learningItems: ["LangGraph", "AI Agents"],
+  },
+  {
+    title: "Backend Development",
+    items: [
+      "Python",
+      "Django",
+      "Django REST Framework",
+      "FastAPI",
+      "REST APIs",
+      "Authentication",
+      "API Integration",
+    ],
+  },
+  { title: "Databases & Vector Stores", items: ["SQL", "SQLite", "MySQL", "Chroma", "FAISS"] },
+  {
+    title: "Frontend",
+    items: [
+      "HTML",
+      "CSS",
+      "Bootstrap",
+      "JavaScript",
+      "TypeScript",
+      "React.js",
+      "Next.js",
+      "Responsive Web Design",
+    ],
+  },
+  {
+    title: "Programming",
+    items: ["Python", "JavaScript", "TypeScript", "C", "C++", "OOP", "Data Structures"],
+  },
+  {
+    title: "Tools & Cloud",
+    items: ["Git", "GitHub", "Postman", "PyCharm", "Vercel", "AWS Cloud Foundations"],
+  },
+  {
+    title: "Professional Skills",
+    items: [
+      "Problem Solving",
+      "Team Collaboration",
+      "Testing",
+      "Debugging",
+      "Deployment",
+      "Clean Code",
+      "Continuous Learning",
+    ],
+  },
 ];
 
 test("SehgalMotors employment uses the supplied duration without invented details", () => {
@@ -34,9 +86,6 @@ test("SehgalMotors employment uses the supplied duration without invented detail
   );
 });
 
-test("SEO & Content Creation is the last toolkit card and lists all 8 supplied skills", () => {
-  const group = skillGroups.at(-1);
-  assert.ok(group, "toolkit must not be empty");
-  assert.equal(group.title, "SEO & Content Creation");
-  assert.deepEqual(group.items, seoSkills);
+test("technical toolkit categories, order, content, and learning items match the request", () => {
+  assert.deepEqual(skillGroups, expectedSkillGroups);
 });

@@ -21,49 +21,71 @@ export const profile = {
   },
 };
 
-export const skillGroups = [
+export type SkillGroup = {
+  title: string;
+  items: string[];
+  learningItems?: string[];
+};
+
+export const skillGroups: SkillGroup[] = [
+  {
+    title: "Generative AI",
+    items: [
+      "LLM APIs (OpenAI, Claude, Gemini)",
+      "LangChain",
+      "RAG",
+      "Embeddings",
+      "Prompt Engineering",
+      "Tool / Function Calling",
+      "LangGraph",
+      "AI Agents",
+    ],
+    learningItems: ["LangGraph", "AI Agents"],
+  },
   {
     title: "Backend Development",
     items: [
       "Python",
       "Django",
       "Django REST Framework",
+      "FastAPI",
       "REST APIs",
-      "CRUD Operations",
       "Authentication",
       "API Integration",
     ],
   },
-  { title: "Databases", items: ["SQL", "SQLite", "MySQL"] },
-  { title: "Programming", items: ["C", "C++", "OOP", "Data Structures"] },
+  { title: "Databases & Vector Stores", items: ["SQL", "SQLite", "MySQL", "Chroma", "FAISS"] },
   {
     title: "Frontend",
     items: [
       "HTML",
       "CSS",
       "Bootstrap",
+      "JavaScript",
       "TypeScript",
       "React.js",
       "Next.js",
       "Responsive Web Design",
     ],
   },
-  { title: "Tools", items: ["Git", "GitHub", "Postman", "PyCharm"] },
   {
-    title: "Professional Skills",
-    items: ["Problem Solving", "Team Collaboration", "Testing", "Deployment"],
+    title: "Programming",
+    items: ["Python", "JavaScript", "TypeScript", "C", "C++", "OOP", "Data Structures"],
   },
   {
-    title: "SEO & Content Creation",
+    title: "Tools & Cloud",
+    items: ["Git", "GitHub", "Postman", "PyCharm", "Vercel", "AWS Cloud Foundations"],
+  },
+  {
+    title: "Professional Skills",
     items: [
-      "SEO Content Writing",
-      "Keyword Research",
-      "On-Page SEO",
-      "Product Description Writing",
-      "Content Optimization",
-      "Meta Title & Description Optimization",
-      "Shopify",
-      "Website Content Management",
+      "Problem Solving",
+      "Team Collaboration",
+      "Testing",
+      "Debugging",
+      "Deployment",
+      "Clean Code",
+      "Continuous Learning",
     ],
   },
 ];

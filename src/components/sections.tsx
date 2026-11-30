@@ -127,7 +127,7 @@ export function Skills() {
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <Reveal>
           <p className="font-mono text-xs uppercase tracking-[0.2em] text-primary">Skills</p>
-          <h2 className="mt-3 text-3xl font-bold tracking-tight sm:text-4xl">Technical toolkit</h2>
+          <h2 className="mt-3 text-3xl font-bold tracking-tight sm:text-4xl">Technical Toolkit</h2>
         </Reveal>
         <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {skillGroups.map((group, i) => (
@@ -135,19 +135,24 @@ export function Skills() {
               <div className="card-surface card-lift h-full p-6">
                 <h3 className="text-base font-semibold">{group.title}</h3>
                 <ul className="mt-4 flex flex-wrap gap-2">
-                  {group.items.map((item) => (
+                  {group.items.map((item) => {
+                    const isLearning = group.learningItems?.includes(item) ?? false;
+                    return (
                     <li
                       key={item}
-                      className="rounded-full border border-border bg-secondary px-3 py-1.5 font-mono text-xs text-secondary-foreground"
+                      title={isLearning ? "Currently learning" : undefined}
+                      className={`rounded-full border border-border bg-secondary px-3 py-1.5 font-mono text-xs text-secondary-foreground ${isLearning ? "border-dashed" : ""}`}
                     >
                       {item}
                     </li>
-                  ))}
+                    );
+                  })}
                 </ul>
               </div>
             </Reveal>
           ))}
         </div>
+        <p className="mt-4 text-xs text-muted-foreground">Dashed outline = currently learning</p>
       </div>
     </section>
   );

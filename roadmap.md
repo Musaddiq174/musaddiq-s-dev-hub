@@ -1,0 +1,2 @@
+- [x] Finish Technical Toolkit cards: add the SEO & Content Creation card second-to-last, remove the legend, and preserve the requested order and learning-chip treatment.
+- [x] Update the About section with the supplied three-paragraph profile, education date, and certification list while preserving its existing layout and styling.

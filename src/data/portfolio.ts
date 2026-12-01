@@ -11,13 +11,20 @@ export const profile = {
   linkedin: "https://linkedin.com/in/musaddiq-hussain/",
   intro:
     "I build backend APIs and AI-powered web applications using Python, Django, and FastAPI. I work with LLM APIs, RAG, and LangChain, and pair them with React and Next.js to take features from database to interface, with a focus on clean code, secure authentication, and practical problem-solving.",
-  about:
-    "Results-driven Junior Python Developer skilled in Django, RESTful API development, and database management. Strong foundation in backend engineering, secure authentication, and performance optimization. Experienced in collaborative team projects focused on scalable web applications, efficient data handling, and clean, maintainable code. Passionate about learning new technologies and applying them to solve real-world problems.",
+  about: [
+    "I'm a Python and Generative AI developer who builds backend APIs and AI-powered web applications. I work with Django, Django REST Framework, and FastAPI on the backend, and with LLM APIs, RAG, and LangChain on the AI side.",
+    "As an Associate Software Engineer at VisNext Software Solutions, I developed Python and Django backend solutions that improved system performance by 30%, and I supported senior developers in building and maintaining RESTful APIs.",
+    "I've deployed 7 web applications, and I'm now going deeper into RAG pipelines and AI agents. I'm looking for a Python, backend, or Generative AI role where I can contribute to real products and keep growing.",
+  ].join("\n\n"),
   education: {
     degree: "Bachelor of Science in Computer Science",
     school: "University of Central Punjab",
-    period: "2021 – 2025",
+    period: "Graduated 2025",
     location: "Lahore, Pakistan",
+    certifications: [
+      "AWS Academy Cloud Foundations (2024)",
+      "Coursera: Django & Backend Development",
+    ],
   },
 };
 
@@ -75,6 +82,19 @@ export const skillGroups: SkillGroup[] = [
   {
     title: "Tools & Cloud",
     items: ["Git", "GitHub", "Postman", "PyCharm", "Vercel", "AWS Cloud Foundations"],
+  },
+  {
+    title: "SEO & Content Creation",
+    items: [
+      "SEO Content Writing",
+      "Keyword Research",
+      "On-Page SEO",
+      "Product Description Writing",
+      "Content Optimization",
+      "Meta Title & Description Optimization",
+      "Shopify",
+      "Website Content Management",
+    ],
   },
   {
     title: "Professional Skills",

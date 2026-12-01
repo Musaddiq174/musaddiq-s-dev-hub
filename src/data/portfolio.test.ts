@@ -61,6 +61,19 @@ const expectedSkillGroups = [
     items: ["Git", "GitHub", "Postman", "PyCharm", "Vercel", "AWS Cloud Foundations"],
   },
   {
+    title: "SEO & Content Creation",
+    items: [
+      "SEO Content Writing",
+      "Keyword Research",
+      "On-Page SEO",
+      "Product Description Writing",
+      "Content Optimization",
+      "Meta Title & Description Optimization",
+      "Shopify",
+      "Website Content Management",
+    ],
+  },
+  {
     title: "Professional Skills",
     items: [
       "Problem Solving",
@@ -84,6 +97,10 @@ test("SehgalMotors employment uses the supplied duration without invented detail
     false,
     "experience card must not carry skill pills",
   );
+});
+
+test("education dates use the supplied graduation wording", () => {
+  assert.equal(profile.education.period, "Graduated 2025");
 });
 
 test("technical toolkit categories, order, content, and learning items match the request", () => {

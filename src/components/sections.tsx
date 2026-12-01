@@ -101,13 +101,27 @@ export function About() {
       <Reveal>
         <p className="font-mono text-xs uppercase tracking-[0.2em] text-primary">About</p>
         <h2 className="mt-3 text-3xl font-bold tracking-tight sm:text-4xl">
-          Backend engineering with clean, maintainable code
+          Backend engineering and AI-powered applications
         </h2>
       </Reveal>
       <div className="mt-8 grid gap-6 lg:grid-cols-[1.4fr_1fr]">
         <Reveal className="card-surface p-7">
           <Code2 className="h-6 w-6 text-primary" aria-hidden="true" />
-          <p className="mt-4 leading-relaxed text-muted-foreground">{profile.about}</p>
+          <div className="mt-4 space-y-3 leading-relaxed text-muted-foreground">
+            {profile.about.split("\n\n").map((paragraph) => (
+              <p key={paragraph}>
+                {paragraph.split(/(30%|7 web applications)/g).map((part, index) =>
+                  part === "30%" || part === "7 web applications" ? (
+                    <span key={index} className="text-foreground">
+                      {part}
+                    </span>
+                  ) : (
+                    part
+                  ),
+                )}
+              </p>
+            ))}
+          </div>
         </Reveal>
         <Reveal delay={80} className="card-surface p-7">
           <GraduationCap className="h-6 w-6 text-primary" aria-hidden="true" />
@@ -115,6 +129,14 @@ export function About() {
           <p className="mt-1 text-muted-foreground">{profile.education.school}</p>
           <p className="mt-3 font-mono text-sm text-muted-foreground">{profile.education.period}</p>
           <p className="mt-1 font-mono text-sm text-muted-foreground">{profile.education.location}</p>
+          <div className="mt-4 border-t border-border pt-4">
+            <p className="font-mono text-xs text-muted-foreground">Certifications</p>
+            <ul className="mt-2 space-y-1.5 font-mono text-xs text-muted-foreground">
+              {profile.education.certifications.map((certification) => (
+                <li key={certification}>{certification}</li>
+              ))}
+            </ul>
+          </div>
         </Reveal>
       </div>
     </section>
@@ -138,13 +160,13 @@ export function Skills() {
                   {group.items.map((item) => {
                     const isLearning = group.learningItems?.includes(item) ?? false;
                     return (
-                    <li
-                      key={item}
-                      title={isLearning ? "Currently learning" : undefined}
-                      className={`rounded-full border border-border bg-secondary px-3 py-1.5 font-mono text-xs text-secondary-foreground ${isLearning ? "border-dashed" : ""}`}
-                    >
-                      {item}
-                    </li>
+                      <li
+                        key={item}
+                        title={isLearning ? "Currently learning" : undefined}
+                        className={`rounded-full border border-border bg-secondary px-3 py-1.5 font-mono text-xs text-secondary-foreground ${isLearning ? "border-dashed" : ""}`}
+                      >
+                        {item}
+                      </li>
                     );
                   })}
                 </ul>
@@ -152,7 +174,6 @@ export function Skills() {
             </Reveal>
           ))}
         </div>
-        <p className="mt-4 text-xs text-muted-foreground">Dashed outline = currently learning</p>
       </div>
     </section>
   );
